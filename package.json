@@ -1,0 +1,26 @@
+{
+  "name": "tg-custom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Maksym-Ryaboshapka/tg-custom.git"
+  },
+  "dependencies": {
+    "chalk": "^5.5.0",
+    "dotenv": "^17.2.1",
+    "telegram": "^2.26.22"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Maksym-Ryaboshapka/tg-custom/issues"
+  },
+  "homepage": "https://github.com/Maksym-Ryaboshapka/tg-custom#readme"
+}
